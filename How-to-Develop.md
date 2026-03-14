@@ -10,16 +10,7 @@ git clone <repository-url>
 cd <repository-directory>
 ```
 
-## 2. Publish the plugin to Maven Local
-
-Build the plugin and publish it to your local Maven repository:
-
-```bash
-PLUGIN_ONLY=true ./gradlew :plugin:publishToMavenLocal
-```
-※ To avoid the dependency setup for the sample module, run the command with `PLUGIN_ONLY=true` to publish the plugin to Maven Local.
-
-## 3. Build the sample app
+## 2. Build the sample app
 
 Build the sample Android app to test the plugin:
 
@@ -29,7 +20,7 @@ Build the sample Android app to test the plugin:
 
 JSON files are generated because schema output is enabled with androidx.room.
 
-## 4. Generate Room schema documentation
+## 3. Generate Room schema documentation
 
 Run the task to generate ER diagrams and documentation from the Room schema:
 
